@@ -50,6 +50,7 @@ novabank/
 Com o compilador **g++** (MinGW, Dev-C++, Code::Blocks ou terminal):
 
 ```bash
+mkdir bin
 g++ -std=c++11 -o bin/sistema_bancario.exe src/sistema_bancario.cpp
 g++ -std=c++11 -o bin/desafio_5_contas.exe src/desafio_5_contas.cpp
 ```
